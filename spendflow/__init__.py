@@ -1,0 +1,1 @@
+"""Local SpendFlow demonstration server."""
